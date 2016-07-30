@@ -19,3 +19,16 @@ Search, removal, and insertion operations are thread-safety.
 [end](https://github.com/paulusmas/bmap/wiki/mpv::end) -- _returns an iterator to the end_
 
 ### Capacity
+[empty](https://github.com/paulusmas/bmap/wiki/mpv::bmap::empty) -- _checks whether the container is empty_
+
+[size](https://github.com/paulusmas/bmap/wiki/mpv::bmap::size) -- _returns the number of elements_
+
+### Modifiers
+[clear](https://github.com/paulusmas/bmap/wiki/mpv::bmap::clear) -- _clears the contents_
+
+[insert](https://github.com/paulusmas/bmap/wiki/mpv::bmap::insert) -- _inserts elements_
+
+[erase](https://github.com/paulusmas/bmap/wiki/mpv::bmap::erase) -- _erases elements_
+
+### Lookup
+[find](https://github.com/paulusmas/bmap/wiki/mpv::bmap::find) -- _finds element with specific key/value_
