@@ -14,7 +14,7 @@ If the key and the value of the different type:
 
 If the key and the value of the same type:
 <pre>
-If an element is not found by the key, then finds by the value
+3) If an element is not found by the key, then finds by the value
 </pre>
 
 ### Example
