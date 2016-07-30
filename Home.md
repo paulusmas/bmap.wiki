@@ -13,4 +13,9 @@ template<
 **mpv::bmap** is a sorted associative container that contains key-value pairs with unique keys and values. Keys are sorted by using the comparison function _**_KeyPr**_, values are sorted by using _**_ValuePr**_.
 Search, removal, and insertion operations are thread-safety.
 
-<h3>Iterators</h3>
+### Iterators
+[begin](https://github.com/paulusmas/bmap/wiki/mpv::map::begin#mpvmapbegin) -- _returns an iterator to the beginning_
+
+[end](https://github.com/paulusmas/bmap/wiki/mpv::end) -- _returns an iterator to the end_
+
+### Capacity
