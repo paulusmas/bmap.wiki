@@ -15,5 +15,5 @@ Removes specified elements from the container.
 *) If the key and the value of the same type, the first are removed by key if it exists, else the removal occurs by value
 
 ## See also
-[erase](https://github.com/paulusmas/bmap/wiki/mpv::bmap::erase) -- _erases elements_
+[clear](https://github.com/paulusmas/bmap/wiki/mpv::bmap::erase) -- _clears the contents_
 
